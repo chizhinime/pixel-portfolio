@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chizhinime Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="loader-wrapper">
+        <div class="loader-heart"></div>
+    </div>
+
+    <div class="theme-toggle" id="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">Chizhinime.</div>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="home" class="hero pixel-border">
+            <div class="profile-img">
+                 <img src="./profile.jpg" alt="profile picture">
+            </div>
+            <h1>Chizhinime</h1>
+            <div class="tagline">Web Developer</div>
+            <p>I create cute and functional websites with a pixel-perfect approach! ✨</p>
+            <div style="margin-top: 20px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <a href="#contact" class="btn">Get In Touch</a>
+                <a href="#" class="btn btn-secondary">Download Resume</a>
+            </div>
+        </section>
+
+        <section id="projects" class="animated slide-up">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card pixel-border">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Digital art creation" class="project-img">
+                    <h3 class="project-title">Aesthetic Study Clock</h3>
+                    <p>A web app that lets users create their study part.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">HTML5 Canvas</span>
+                        <span class="tech-tag">CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://digital-study-clock.vercel.app/" class="btn">Live Demo</a>
+                        <a href="https://github.com/chizhinime/digital-study-clock" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card pixel-border">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Retro gaming setup" class="project-img">
+                    <h3 class="project-title">Retro Game Collection</h3>
+                    <p>A collection of browser-based games with a retro pixel aesthetic.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Phaser.js</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">WebGL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card pixel-border">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="E-commerce website interface" class="project-img">
+                    <h3 class="project-title">Cute Shop E-Commerce</h3>
+                    <p>An online store with a cute pixel design selling digital assets.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="animated slide-up">
+            <h2>Skills & Tech Stack</h2>
+            <div class="skills-container">
+                <div class="skill-category pixel-border">
+                    <h3 class="skill-title">Frontend</h3>
+                    <ul class="skill-list">
+                        <li><i class="fab fa-html5"></i> HTML5 & CSS3</li>
+                        <li><i class="fab fa-js-square"></i> JavaScript (ES6+)</li>
+                        <li><i class="fab fa-react"></i> React.js</li>
+                        <li><i class="fab fa-vuejs"></i> Vue.js</li>
+                        <li><i class="fas fa-paint-brush"></i> Pixel Art Design</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category pixel-border">
+                    <h3 class="skill-title">Backend</h3>
+                    <ul class="skill-list">
+                        <li><i class="fab fa-node-js"></i> Node.js</li>
+                        <li><i class="fas fa-server"></i> Express</li>
+                        <li><i class="fab fa-python"></i> Python</li>
+                        <li><i class="fas fa-database"></i> MongoDB</li>
+                        <li><i class="fas fa-code"></i> RESTful APIs</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category pixel-border">
+                    <h3 class="skill-title">Tools</h3>
+                    <ul class="skill-list">
+                        <li><i class="fab fa-git-alt"></i> Git & GitHub</li>
+                        <li><i class="fas fa-code"></i> VS Code</li>
+                        <li><i class="fab fa-figma"></i> Figma</li>
+                        <li><i class="fas fa-palette"></i> Adobe Creative Suite</li>
+                        <li><i class="fas fa-gamepad"></i> Aseprite</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="animated slide-up">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>chizhinimec@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Pixelville, Digital Land</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="pixel-border">
+            <p>Made with ♥ and pixels • © 2025 Chizhinime.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
